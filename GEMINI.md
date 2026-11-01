@@ -38,3 +38,7 @@ Pour toute tâche complexe (nouvelles mécaniques, exploration de code moteur, b
    - Chaque nouvelle mécanique de jeu créée ou refondue (ex: multi-conditions, prefabs, retour au nid) DOIT être ajoutée immédiatement en exemple Few-Shot dans le `SYSTEM_PROMPT` de `auto_coder.py`.
 4. **Mentoring IA Systématique** :
    - Conclure chaque rapport technique par une section `## 🤖 Note d'Ingénierie IA` expliquant les concepts sous-jacents (LLMs, Stigmergie, RAG, Quantization, Multi-Agent Systems, etc.).
+5. **Git Branching Strategy (Obligatoire)** :
+   - `main` : Branche de production / versions stables testées in-game.
+   - `develop` : Branche d'intégration active.
+   - `feature/<nom-feature>` : Chaque nouvelle mécanique, refonte ou correctif lourd est développé sur sa propre branche dédiée, testé in-game, puis fusionné avec commits conventionnels (`feat:`, `fix:`, `refactor:`).
