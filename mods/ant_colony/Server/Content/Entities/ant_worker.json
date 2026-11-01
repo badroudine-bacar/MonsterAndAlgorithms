@@ -1,0 +1,45 @@
+{
+  "Id": "nighttales:ant_worker",
+  "DisplayName": "Ant Worker",
+
+  "Model": "Client/Models/ant_worker.blockymodel",
+  "Texture": "Client/Textures/entities/ant_texture.png",
+
+  "Hitbox": {
+    "Width": 0.4,
+    "Height": 0.3
+  },
+
+  "Attributes": {
+    "MaxHealth": 10.0,
+    "Speed": 1.5,
+    "AttackDamage": 2.0,
+    "AttackRange": 0.5,
+    "FollowRange": 16.0
+  },
+
+  "AnimationSets": [
+    "Client/Animations/walk2_animation.blockyanim"
+  ],
+
+  "AI": {
+    "Behavior": "Neutral",
+    "TargetingRange": 8.0,
+    "CanSwim": false,
+    "CanClimbWalls": true
+  },
+
+  "Spawning": {
+    "SpawnEgg": {
+      "PrimaryColor": "#3B2507",
+      "SecondaryColor": "#FF4500"
+    },
+    "NaturalSpawn": false
+  },
+
+  "Loot": {
+    "OnDeath": []
+  },
+
+  "_comment": "Référencé par AntBehaviorSystem.java via l'ID nighttales:ant_worker"
+}

@@ -1,0 +1,13 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Ant",
+  "Modify": {
+    "Appearance": "Ant_Soldier",
+    "MaxHealth": 60,
+    "ClimbHeight": 1.2,
+    "ViewRange": 32,
+    "WanderRadius": 500,
+    "MaxSpeed": 6.5,
+    "IsSoldier": true
+  }
+}

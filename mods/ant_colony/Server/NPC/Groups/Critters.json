@@ -1,0 +1,10 @@
+{
+  "IncludeRoles": [
+    "Frog*",
+    "Gecko",
+    "Meerkat",
+    "Mouse",
+    "Squirrel",
+    "Ant*"
+  ]
+}

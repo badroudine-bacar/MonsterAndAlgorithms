@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "Poche de Venin de Fourmi",
+    "Description": "Sécrétion acide et venimeuse issue de la colonie de fourmis. Matière première pour l'alchimie."
+  },
+  "Categories": [
+    "Items"
+  ],
+  "Model": "Resources/Materials/Ingot.blockymodel",
+  "Texture": "Resources/Materials/Ingot_Textures/Adamantite.png",
+  "PlayerAnimationsId": "Item",
+  "Icon": "Icons/ItemsGenerated/Fluid_Slime.png",
+  "MaxStack": 64,
+  "Tags": {
+    "Type": [
+      "Ingredient"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Items_Ingots",
+  "DropOnDeath": true
+}

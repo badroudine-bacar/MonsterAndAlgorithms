@@ -1,0 +1,11 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Ant",
+  "Modify": {
+    "Appearance": "Ant",
+    "MaxHealth": 15,
+    "ClimbHeight": 1.2,
+    "ViewRange": 24,
+    "WanderRadius": 16
+  }
+}

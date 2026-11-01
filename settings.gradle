@@ -1,0 +1,12 @@
+// ============================================================
+// settings.gradle — Monster & Algorithms (Multi-project build)
+// ============================================================
+
+rootProject.name = 'MonsterAndAlgorithms'
+
+// Modules core + mods
+include 'core'
+include 'mods:ant_colony'
+include 'mods:wolf_pack'
+include 'mods:fish_swarm'
+include 'mods:fungus_hive'

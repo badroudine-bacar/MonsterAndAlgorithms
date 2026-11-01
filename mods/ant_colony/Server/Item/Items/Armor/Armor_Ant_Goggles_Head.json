@@ -1,0 +1,31 @@
+{
+  "TranslationProperties": {
+    "Name": "Lunettes Phéromonales de Myrmécologue",
+    "Description": "Permet de percevoir les effluves et pistes phéromonales émises par la colonie de fourmis."
+  },
+  "Parent": "Armor_Iron_Head",
+  "ItemLevel": 20,
+  "Icon": "Icons/ItemsGenerated/Armor_Diving_Crude_Head.png",
+  "Model": "Items/Armors/Diving_Crude/Head.blockymodel",
+  "Texture": "Items/Armors/Diving_Crude/Head_Texture.png",
+  "Armor": {
+    "ArmorSlot": "Head",
+    "CosmeticsToHide": [
+      "HeadAccessory"
+    ],
+    "StatModifiers": {
+      "Health": [
+        {
+          "Amount": 5,
+          "CalculationType": "Additive"
+        }
+      ]
+    }
+  },
+  "Tags": {
+    "Type": [
+      "Armor"
+    ]
+  },
+  "Quality": "Rare"
+}

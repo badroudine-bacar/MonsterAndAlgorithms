@@ -1,0 +1,8 @@
+{
+  "Group": "NightTales",
+  "Name": "ant-colony",
+  "Version": "0.1.0",
+  "Description": "Mod Ant Colony - Fourmis avec modele Blockbench et algorithmes bio-inspires",
+  "ServerVersion": "*",
+  "IncludesAssetPack": true
+}

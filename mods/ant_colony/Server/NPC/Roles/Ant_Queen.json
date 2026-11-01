@@ -1,0 +1,12 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Ant",
+  "Modify": {
+    "Appearance": "Ant_Queen",
+    "MaxHealth": 150,
+    "ClimbHeight": 1.0,
+    "ViewRange": 16,
+    "WanderRadius": 3,
+    "IsQueen": true
+  }
+}

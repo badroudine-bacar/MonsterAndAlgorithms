@@ -1,0 +1,77 @@
+{
+  "Model": "NPC/Ant/Models/Model.blockymodel",
+  "Texture": "NPC/Ant/Models/Texture.png",
+  "EyeHeight": 0.50,
+  "HitBox": {
+    "Max": {
+      "X": 0.55,
+      "Y": 1.10,
+      "Z": 0.6
+    },
+    "Min": {
+      "X": -0.55,
+      "Y": 0.0,
+      "Z": -3.1
+    }
+  },
+  "MinScale": 1.25,
+  "MaxScale": 1.3,
+  "Particles": [
+    {
+      "SystemId": "Dungeon_Goblin_Spores_Orange_Dense",
+      "PositionOffset": {
+        "Y": 0.0,
+        "Z": -0.25
+      },
+      "TargetNodeName": "BODY",
+      "Scale": 0.45
+    }
+  ],
+  "AnimationSets": {
+    "Idle": {
+      "Animations": [
+        {
+          "Animation": "NPC/Ant/Animations/Idle.blockyanim",
+          "Speed": 1.2,
+          "Looping": true
+        }
+      ]
+    },
+    "Walk": {
+      "Animations": [
+        {
+          "Animation": "NPC/Ant/Animations/Walk.blockyanim",
+          "Speed": 1.25,
+          "BlendingDuration": 0.1
+        }
+      ]
+    },
+    "Pickup": {
+      "Animations": [
+        {
+          "Animation": "NPC/Ant/Animations/Pickup.blockyanim",
+          "Speed": 1.0,
+          "BlendingDuration": 0.05
+        }
+      ]
+    },
+    "Deposit": {
+      "Animations": [
+        {
+          "Animation": "NPC/Ant/Animations/Deposit.blockyanim",
+          "Speed": 1.0,
+          "BlendingDuration": 0.05
+        }
+      ]
+    },
+    "CarryWalk": {
+      "Animations": [
+        {
+          "Animation": "NPC/Ant/Animations/Carry_Walk.blockyanim",
+          "Speed": 1.0,
+          "BlendingDuration": 0.1
+        }
+      ]
+    }
+  }
+}

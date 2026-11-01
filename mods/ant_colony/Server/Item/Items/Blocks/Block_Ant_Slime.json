@@ -1,0 +1,36 @@
+{
+  "TranslationProperties": {
+    "Name": "Résine Gluante de Fourmi"
+  },
+  "Icon": "Icons/ItemsGenerated/Fluid_Slime.png",
+  "Categories": [
+    "Blocks.Deco"
+  ],
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Cube",
+    "Group": "Slime",
+    "BlockSoundSetId": "Mud",
+    "PhysicalMaterialId": "Dirt",
+    "ParticleColor": "#67ff4e",
+    "Textures": [
+      {
+        "Weight": 1,
+        "All": "BlockTextures/Fluid_Slime.png"
+      }
+    ],
+    "MovementSettings": {
+      "HorizontalSpeedMultiplier": 0.5,
+      "JumpForceMultiplier": 0.5,
+      "Drag": 0.85
+    },
+    "Gathering": {
+      "Breaking": {
+        "DropList": "Drop_Ant_Slime",
+        "GatherType": "SoftBlocks"
+      }
+    },
+    "BlockParticleSetId": "Snow"
+  },
+  "PlayerAnimationsId": "Block"
+}

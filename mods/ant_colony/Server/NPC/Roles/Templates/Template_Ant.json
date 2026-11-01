@@ -1,0 +1,1148 @@
+{
+  "Type": "Abstract",
+  "KnockbackScale": 0.5,
+  "StartState": "Idle",
+  "Parameters": {
+    "Appearance": {
+      "Value": "Ant",
+      "Description": "Model to be used"
+    },
+    "ViewRange": {
+      "Value": 24,
+      "Description": "View range"
+    },
+    "ViewSector": {
+      "Value": 180,
+      "Description": "View sector"
+    },
+    "HearingRange": {
+      "Value": 15,
+      "Description": "Hearing range"
+    },
+    "AlertedRange": {
+      "Value": 30,
+      "Description": "A range within which the player can be seen/sensed when the NPC is alerted to their presence"
+    },
+    "DistractedSenseRange": {
+      "Value": 5,
+      "Description": "Hearing range when distracted by dropped fish"
+    },
+    "IdleMotionComponent": {
+      "Value": "Component_Instruction_Intelligent_Idle_Motion_Configurable_Leashed_Wander",
+      "Description": "The component that controls how the NPC moves during idle state"
+    },
+    "AttractiveItems": {
+      "Value": [
+        "Food_Bread",
+        "Food_Cheese",
+        "Food_Beef_Raw",
+        "Food_Chicken_Raw",
+        "Food_Pork_Raw",
+        "Food_Fish_Raw",
+        "Food_Salad_Berry",
+        "Food_Pie_Apple",
+        "Food_Pie_Meat",
+        "Food_Pie_Pumpkin",
+        "Plant_Fruit_Apple",
+        "Plant_Fruit_Berries_Red",
+        "Plant_Fruit_Azure",
+        "Plant_Fruit_Pinkberry"
+      ],
+      "TypeHint": "String",
+      "Description": "Item to look for in players hand"
+    },
+    "WanderRadius": {
+      "Value": 16,
+      "Description": "Wander Radius"
+    },
+    "MotionWander1Timer": {
+      "Value": [
+        3,
+        6
+      ],
+      "Description": "How long the NPC will perform the Wander motion for, in seconds"
+    },
+    "MotionWander2Timer": {
+      "Value": [
+        3,
+        6
+      ],
+      "Description": "How long the NPC will perform the WanderInCircle motion for, in seconds"
+    },
+    "MotionNothingTimer": {
+      "Value": [
+        1,
+        2
+      ],
+      "Description": "How long the NPC will stop for between wandering motions, in seconds"
+    },
+    "DropList": {
+      "Value": "Empty",
+      "Description": "Drop items"
+    },
+    "MaxSpeed": {
+      "Value": 9,
+      "Description": "Max NPC walk speed"
+    },
+    "AttitudeGroup": {
+      "Value": "Critters",
+      "Description": "This NPCs attitude group"
+    },
+    "DefaultPlayerAttitude": {
+      "Value": "Hostile",
+      "Description": "Default attitude towards players"
+    },
+    "MaxHealth": {
+      "Value": 15,
+      "Description": "Max health for the NPC"
+    },
+    "FlockArray": {
+      "Value": [],
+      "TypeHint": "String",
+      "Description": "Array containing NPCs for this flock type"
+    },
+    "DeathParticles": {
+      "Value": "Effect_Death",
+      "Description": "The particle system that spawns when the NPC's corpse disappears."
+    },
+    "DropDeathItemsInstantly": {
+      "Value": false,
+      "Description": "Whether the NPC's drop list should be executed when the NPC dies. If set to false, items drop when the corpse disappears."
+    },
+    "DeathAnimationTime": {
+      "Value": 2,
+      "Description": "The time it takes for this NPC's corpse to disappear."
+    },
+    "IsMemory": {
+      "Value": false,
+      "Description": "Defines if the NPC is a memory"
+    },
+    "MemoriesCategory": {
+      "Value": "Other",
+      "Description": "Defines the category of the memory"
+    },
+    "MemoriesNameOverride": {
+      "Value": "",
+      "Description": "Overrides the memory name if set"
+    },
+    "MemoriesUnlockedBy": {
+      "Value": "Proximity",
+      "Description": "How the player records the memory, either Proximity or Kill."
+    },
+    "MemoriesKillRange": {
+      "Value": 0,
+      "Description": "Radius in blocks in which the memory is recorded when the NPC dies. 0 uses the server default."
+    },
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Template.name",
+      "Description": "Translation key for NPC name display"
+    },
+    "ClimbHeight": {
+      "Value": 1.2,
+      "Description": "The maximum climb height, in blocks."
+    },
+    "ClimbSpeedConst": {
+      "Value": 3.0,
+      "Description": "Climb speed constant."
+    },
+    "AscentAnimationType": {
+      "Value": "Walk",
+      "Description": "Animation when climbing up."
+    },
+    "IsQueen": {
+      "Value": false,
+      "Description": "Whether this ant is the queen"
+    },
+    "IsSoldier": {
+      "Value": false,
+      "Description": "Whether this ant is a soldier"
+    }
+  },
+  "IsMemory": {
+    "Compute": "IsMemory"
+  },
+  "MemoriesCategory": {
+    "Compute": "MemoriesCategory"
+  },
+  "MemoriesNameOverride": {
+    "Compute": "MemoriesNameOverride"
+  },
+  "MemoriesUnlockedBy": {
+    "Compute": "MemoriesUnlockedBy"
+  },
+  "MemoriesKillRange": {
+    "Compute": "MemoriesKillRange"
+  },
+  "FlockSpawnTypes": {
+    "Compute": "FlockArray"
+  },
+  "DropList": {
+    "Compute": "DropList"
+  },
+  "Appearance": {
+    "Compute": "Appearance"
+  },
+  "DisableDamageGroups": [
+    "Self"
+  ],
+  "DefaultNPCAttitude": "Ignore",
+  "DefaultPlayerAttitude": {
+    "Compute": "DefaultPlayerAttitude"
+  },
+  "AttitudeGroup": {
+    "Compute": "AttitudeGroup"
+  },
+  "DeathParticles": {
+    "Compute": "DeathParticles"
+  },
+  "DropDeathItemsInstantly": {
+    "Compute": "DropDeathItemsInstantly"
+  },
+  "DeathAnimationTime": {
+    "Compute": "DeathAnimationTime"
+  },
+  "MotionControllerList": [
+    {
+      "Type": "Walk",
+      "MaxWalkSpeed": {
+        "Compute": "MaxSpeed"
+      },
+      "Gravity": 10,
+      "MaxFallSpeed": 15,
+      "Acceleration": 18,
+      "MaxRotationSpeed": 270,
+      "MaxClimbHeight": {
+        "Compute": "ClimbHeight"
+      },
+      "MinJumpHeight": 0.8,
+      "AscentAnimationType": {
+        "Compute": "AscentAnimationType"
+      },
+      "ClimbSpeedConst": {
+        "Compute": "ClimbSpeedConst"
+      },
+      "ClimbSpeedMult": 1.0,
+      "DescendSpeedCompensation": 0.9,
+      "DescendFlatness": 0.7,
+      "DescentSteepness": 1.4,
+      "DescentBlending": 1.8
+    }
+  ],
+  "MaxHealth": {
+    "Compute": "MaxHealth"
+  },
+  "Instructions": [
+    {
+      "Instructions": [
+        {
+          "Sensor": {
+            "Type": "Damage",
+            "Combat": true,
+            "TargetSlot": "LockedTarget"
+          },
+          "ActionsBlocking": true,
+          "Actions": [
+            {
+              "Type": "DisplayName",
+              "DisplayName": "[ALERTE] ⚠️ Attaque reçue !"
+            },
+            {
+              "Type": "Log",
+              "Message": "[ANT_DEBUG] >>> FOURMI ATTAQUEE ! Diffusion Ant_Alarm ! <<<"
+            },
+            {
+              "Type": "Beacon",
+              "Message": "Ant_Alarm",
+              "TargetGroups": [
+                "Critters"
+              ],
+              "SendTargetSlot": "LockedTarget",
+              "Range": 30.0
+            },
+            {
+              "Type": "State",
+              "State": "Panic"
+            }
+          ]
+        },
+        {
+          "Enabled": {
+            "Compute": "IsSoldier"
+          },
+          "Sensor": {
+            "Type": "Beacon",
+            "Message": "Ant_Alarm",
+            "Range": 30.0,
+            "TargetSlot": "LockedTarget"
+          },
+          "ActionsBlocking": true,
+          "Actions": [
+            {
+              "Type": "DisplayName",
+              "DisplayName": "[Soldat] ⚔️ RIPOSTE IMMÉDIATE !"
+            },
+            {
+              "Type": "Log",
+              "Message": "[ANT_DEBUG] Soldat : Reception de Ant_Alarm -> Passage en Combat"
+            },
+            {
+              "Type": "State",
+              "State": "Combat"
+            }
+          ]
+        },
+        {
+          "Enabled": {
+            "Compute": "!IsSoldier && !IsQueen"
+          },
+          "Sensor": {
+            "Type": "Beacon",
+            "Message": "Ant_Alarm",
+            "Range": 30.0
+          },
+          "ActionsBlocking": true,
+          "Actions": [
+            {
+              "Type": "DisplayName",
+              "DisplayName": "[Ouvrière] 🏃 Fuite vers le nid !"
+            },
+            {
+              "Type": "Log",
+              "Message": "[ANT_DEBUG] Ouvriere : Reception de Ant_Alarm -> Fuite en Panic"
+            },
+            {
+              "Type": "State",
+              "State": "Panic"
+            }
+          ]
+        },
+        {
+          "Enabled": {
+            "Compute": "IsQueen"
+          },
+          "Continue": true,
+          "Sensor": {
+            "Type": "Timer",
+            "Name": "QueenPheromoneTimer",
+            "State": "Stopped"
+          },
+          "Actions": [
+            {
+              "Type": "Log",
+              "Message": "[ANT_DEBUG] Reine diffuse QueenPheromone"
+            },
+            {
+              "Type": "Beacon",
+              "Message": "QueenPheromone",
+              "Range": 64.0,
+              "ExpirationTime": 3.0,
+              "TargetGroups": [
+                "Critters"
+              ]
+            },
+            {
+              "Type": "TimerRestart",
+              "Name": "QueenPheromoneTimer"
+            }
+          ]
+        },
+        {
+          "Enabled": {
+            "Compute": "IsQueen"
+          },
+          "Continue": true,
+          "Sensor": {
+            "Type": "Timer",
+            "Name": "QueenPheromoneTimer",
+            "State": "Stopped",
+            "Once": true
+          },
+          "Actions": [
+            {
+              "Type": "TimerStart",
+              "Name": "QueenPheromoneTimer",
+              "StartValueRange": [
+                0.2,
+                0.5
+              ],
+              "RestartValueRange": [
+                1.5,
+                2.0
+              ]
+            }
+          ]
+        },
+        {
+          "Enabled": {
+            "Compute": "IsQueen"
+          },
+          "Sensor": {
+            "Type": "And",
+            "Sensors": [
+              {
+                "Type": "Flag",
+                "Name": "Food2",
+                "Set": true
+              },
+              {
+                "Type": "Beacon",
+                "Message": "FoodDelivered",
+                "Range": 10.0
+              }
+            ]
+          },
+          "ActionsBlocking": true,
+          "Actions": [
+            {
+              "Type": "DisplayName",
+              "DisplayName": "[Reine] 🥚 QUOTA 3/3 ATTEINT ! Naissance..."
+            },
+            {
+              "Type": "Log",
+              "Message": "[ANT_DEBUG] >>> REINE : QUOTA 3/3 ATTEINT ! Naissance d une nouvelle fourmi ! <<<"
+            },
+            {
+              "Type": "PlayAnimation",
+              "Slot": "Status",
+              "Animation": "LayEgg"
+            },
+            {
+              "Type": "Timeout",
+              "Delay": [
+                1.0,
+                1.3
+              ]
+            },
+            {
+              "Type": "Random",
+              "Actions": [
+                {
+                  "Weight": 7,
+                  "Action": {
+                    "Type": "Spawn",
+                    "Kind": "Ant_Worker",
+                    "DistanceRange": [
+                      2.5,
+                      3.5
+                    ],
+                    "SpawnAngle": 360,
+                    "CountRange": [
+                      1,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "Weight": 3,
+                  "Action": {
+                    "Type": "Spawn",
+                    "Kind": "Ant_Soldier",
+                    "DistanceRange": [
+                      2.5,
+                      3.5
+                    ],
+                    "SpawnAngle": 360,
+                    "CountRange": [
+                      1,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "Type": "SetBlockToPlace",
+              "Block": "Fluid_Slime"
+            },
+            {
+              "Type": "SetFlag",
+              "Name": "Food1",
+              "SetTo": false
+            },
+            {
+              "Type": "SetFlag",
+              "Name": "Food2",
+              "SetTo": false
+            },
+            {
+              "Type": "Timeout",
+              "Delay": [
+                1.0,
+                1.5
+              ]
+            },
+            {
+              "Type": "DisplayName",
+              "DisplayName": "[Reine] Quota réinitialisé (0/3)"
+            }
+          ]
+        },
+        {
+          "Enabled": {
+            "Compute": "IsQueen"
+          },
+          "Sensor": {
+            "Type": "And",
+            "Sensors": [
+              {
+                "Type": "Flag",
+                "Name": "Food1",
+                "Set": true
+              },
+              {
+                "Type": "Beacon",
+                "Message": "FoodDelivered",
+                "Range": 10.0
+              }
+            ]
+          },
+          "ActionsBlocking": true,
+          "Actions": [
+            {
+              "Type": "DisplayName",
+              "DisplayName": "[Reine] 🍯 Nourriture reçue (2/3)"
+            },
+            {
+              "Type": "Log",
+              "Message": "[ANT_DEBUG] Reine : Nourriture recue -> Quota 2/3 atteint"
+            },
+            {
+              "Type": "SetBlockToPlace",
+              "Block": "Fluid_Slime"
+            },
+            {
+              "Type": "SetFlag",
+              "Name": "Food2",
+              "SetTo": true
+            }
+          ]
+        },
+        {
+          "Enabled": {
+            "Compute": "IsQueen"
+          },
+          "Sensor": {
+            "Type": "Beacon",
+            "Message": "FoodDelivered",
+            "Range": 10.0
+          },
+          "ActionsBlocking": true,
+          "Actions": [
+            {
+              "Type": "DisplayName",
+              "DisplayName": "[Reine] 🍯 Nourriture reçue (1/3)"
+            },
+            {
+              "Type": "Log",
+              "Message": "[ANT_DEBUG] Reine : Nourriture recue -> Quota 1/3 atteint"
+            },
+            {
+              "Type": "SetBlockToPlace",
+              "Block": "Fluid_Slime"
+            },
+            {
+              "Type": "SetFlag",
+              "Name": "Food1",
+              "SetTo": true
+            }
+          ]
+        },
+        {
+          "Enabled": {
+            "Compute": "IsQueen"
+          },
+          "Sensor": {
+            "Type": "CanPlaceBlock",
+            "Direction": "Backward",
+            "Offset": "BodyPosition"
+          },
+          "Actions": [
+            {
+              "Type": "PlaceBlock"
+            }
+          ]
+        },
+        {
+          "Sensor": {
+            "Type": "State",
+            "State": "Idle"
+          },
+          "Instructions": [
+            {
+              "Reference": "Component_Instruction_Clear_Status_Animation"
+            },
+            {
+              "Reference": "Component_Instruction_Damage_Check",
+              "Modify": {
+                "_ExportStates": [
+                  "Flee",
+                  "Panic"
+                ],
+                "AlertedRange": {
+                  "Compute": "AlertedRange"
+                }
+              }
+            },
+            {
+              "Sensor": {
+                "Type": "Or",
+                "Sensors": [
+                  {
+                    "Type": "Player",
+                    "Range": 4,
+                    "LockOnTarget": true,
+                    "Filters": [
+                      {
+                        "Type": "LineOfSight"
+                      }
+                    ]
+                  },
+                  {
+                    "Reference": "Component_Sensor_Sight_By_Attitude",
+                    "Modify": {
+                      "ViewRange": {
+                        "Compute": "ViewRange"
+                      },
+                      "ViewSector": {
+                        "Compute": "ViewSector"
+                      },
+                      "Attitudes": [
+                        "Hostile"
+                      ]
+                    }
+                  },
+                  {
+                    "Reference": "Component_Sensor_Sound_By_Attitude",
+                    "Modify": {
+                      "HearingRange": {
+                        "Compute": "HearingRange"
+                      },
+                      "ThroughWalls": false,
+                      "Attitudes": [
+                        "Hostile"
+                      ]
+                    }
+                  }
+                ]
+              },
+              "Actions": [
+                {
+                  "Type": "State",
+                  "State": "Alerted"
+                }
+              ]
+            },
+            {
+              "Enabled": {
+                "Compute": "!isEmptyStringArray(AttractiveItems)"
+              },
+              "Sensor": {
+                "Type": "DroppedItem",
+                "Range": {
+                  "Compute": "ViewRange"
+                },
+                "ViewSector": {
+                  "Compute": "ViewSector"
+                },
+                "Items": {
+                  "Compute": "AttractiveItems"
+                }
+              },
+              "Actions": [
+                {
+                  "Type": "State",
+                  "State": "Curious"
+                }
+              ]
+            },
+            {
+              "Reference": {
+                "Compute": "IdleMotionComponent"
+              },
+              "Interfaces": [
+                "Hytale.Instruction.Intelligent.Idle.Motion.ConfigurableWander"
+              ],
+              "Nullable": true,
+              "Modify": {
+                "WanderRadius": {
+                  "Compute": "WanderRadius"
+                },
+                "MotionWander1Timer": {
+                  "Compute": "MotionWander1Timer"
+                },
+                "MotionWander2Timer": {
+                  "Compute": "MotionWander2Timer"
+                },
+                "MotionNothingTimer": {
+                  "Compute": "MotionNothingTimer"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "Sensor": {
+            "Type": "State",
+            "State": "Alerted"
+          },
+          "Instructions": [
+            {
+              "Reference": "Component_Instruction_Generic_Alerted",
+              "Modify": {
+                "_ExportStates": [
+                  "Panic",
+                  "Idle",
+                  "Flee"
+                ],
+                "AlertedRange": {
+                  "Compute": "AlertedRange"
+                },
+                "WaitTime": [
+                  0.5,
+                  0.5
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "Enabled": {
+            "Compute": "!IsQueen && !isEmptyStringArray(AttractiveItems)"
+          },
+          "Sensor": {
+            "Type": "State",
+            "State": "Curious"
+          },
+          "Instructions": [
+            {
+              "Reference": "Component_Instruction_Clear_Status_Animation"
+            },
+            {
+              "Reference": "Component_Instruction_Damage_Check",
+              "Modify": {
+                "_ExportStates": [
+                  "Flee",
+                  "Panic"
+                ],
+                "AlertedRange": {
+                  "Compute": "AlertedRange"
+                }
+              }
+            },
+            {
+              "Sensor": {
+                "Type": "Or",
+                "Sensors": [
+                  {
+                    "Type": "Player",
+                    "Range": 4,
+                    "LockOnTarget": true,
+                    "Filters": [
+                      {
+                        "Type": "LineOfSight"
+                      }
+                    ]
+                  },
+                  {
+                    "Reference": "Component_Sensor_Sight_By_Attitude",
+                    "Modify": {
+                      "ViewRange": {
+                        "Compute": "DistractedSenseRange"
+                      },
+                      "ViewSector": {
+                        "Compute": "ViewSector"
+                      },
+                      "Attitudes": [
+                        "Hostile"
+                      ]
+                    }
+                  }
+                ]
+              },
+              "Actions": [
+                {
+                  "Type": "State",
+                  "State": "Alerted"
+                }
+              ]
+            },
+            {
+              "Sensor": {
+                "Type": "State",
+                "State": ".Default"
+              },
+              "Instructions": [
+                {
+                  "ActionsBlocking": true,
+                  "Actions": [
+                    {
+                      "Type": "PlayAnimation",
+                      "Slot": "Status",
+                      "Animation": "Idle"
+                    },
+                    {
+                      "Type": "Timeout",
+                      "Delay": [
+                        0.1,
+                        0.25
+                      ]
+                    },
+                    {
+                      "Type": "State",
+                      "State": ".Seek"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "Sensor": {
+                "Type": "State",
+                "State": ".Seek"
+              },
+              "Instructions": [
+                {
+                  "Reference": "Component_Instruction_Clear_Status_Animation"
+                },
+                {
+                  "Sensor": {
+                    "Type": "DroppedItem",
+                    "Range": 2.5,
+                    "Items": {
+                      "Compute": "AttractiveItems"
+                    }
+                  },
+                  "ActionsBlocking": true,
+                  "Actions": [
+                    {
+                      "Type": "PlayAnimation",
+                      "Slot": "Status",
+                      "Animation": "Pickup"
+                    },
+                    {
+                      "Type": "Timeout",
+                      "Delay": [
+                        0.25,
+                        0.35
+                      ]
+                    },
+                    {
+                      "Type": "PickUpItem",
+                      "Range": 2.5,
+                      "StorageTarget": "Hotbar"
+                    },
+                    {
+                      "Type": "DisplayName",
+                      "DisplayName": "[Ouvrière] 🍯 Nourriture trouvée -> Go Reine"
+                    },
+                    {
+                      "Type": "Log",
+                      "Message": "[ANT_DEBUG] Fourmi ouvriere : Nourriture ramassee -> Passage en ReturnToQueen"
+                    },
+                    {
+                      "Type": "State",
+                      "State": "ReturnToQueen"
+                    }
+                  ]
+                },
+                {
+                  "Sensor": {
+                    "Type": "DroppedItem",
+                    "Range": {
+                      "Compute": "ViewRange"
+                    },
+                    "ViewSector": {
+                      "Compute": "ViewSector"
+                    },
+                    "Items": {
+                      "Compute": "AttractiveItems"
+                    }
+                  },
+                  "BodyMotion": {
+                    "Type": "Seek",
+                    "SlowDownDistance": 1.5,
+                    "StopDistance": 0.8,
+                    "RelativeSpeed": 0.85
+                  }
+                },
+                {
+                  "Actions": [
+                    {
+                      "Type": "State",
+                      "State": "Idle"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Sensor": {
+            "Type": "State",
+            "State": "Flee"
+          },
+          "Instructions": [
+            {
+              "Reference": "Component_Instruction_Generic_Multitarget_Flee",
+              "Modify": {
+                "_ExportStates": [
+                  "Panic",
+                  "Idle",
+                  "Panic"
+                ],
+                "ViewRange": {
+                  "Compute": "ViewRange"
+                },
+                "ViewSector": {
+                  "Compute": "ViewSector"
+                },
+                "HearingRange": {
+                  "Compute": "HearingRange"
+                },
+                "AlertedRange": {
+                  "Compute": "AlertedRange"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "Sensor": {
+            "Type": "State",
+            "State": "Panic"
+          },
+          "Instructions": [
+            {
+              "Reference": "Component_Instruction_Generic_Panic",
+              "Modify": {
+                "_ExportStates": [
+                  "Idle"
+                ],
+                "AlertedRange": {
+                  "Compute": "AlertedRange"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "Sensor": {
+            "Type": "State",
+            "State": "Combat"
+          },
+          "Instructions": [
+            {
+              "Sensor": {
+                "Type": "Target",
+                "TargetSlot": "LockedTarget",
+                "Range": 2.2
+              },
+              "BodyMotion": {
+                "Type": "Nothing"
+              },
+              "ActionsBlocking": true,
+              "Actions": [
+                {
+                  "Type": "DisplayName",
+                  "DisplayName": "[Soldat] 💥 Morsure venimeuse !"
+                },
+                {
+                  "Type": "Log",
+                  "Message": "[ANT_DEBUG] Soldat : Attaque au corps-a-corps sur LockedTarget !"
+                },
+                {
+                  "Type": "PlayAnimation",
+                  "Slot": "Status",
+                  "Animation": "Pickup"
+                },
+                {
+                  "Type": "Timeout",
+                  "Delay": [
+                    0.4,
+                    0.6
+                  ]
+                }
+              ]
+            },
+            {
+              "Sensor": {
+                "Type": "Target",
+                "TargetSlot": "LockedTarget",
+                "Range": 32.0
+              },
+              "BodyMotion": {
+                "Type": "Seek",
+                "StopDistance": 1.5,
+                "SlowDownDistance": 3.0,
+                "RelativeSpeed": 1.1
+              }
+            },
+            {
+              "Sensor": {
+                "Type": "Any"
+              },
+              "Actions": [
+                {
+                  "Type": "Timeout",
+                  "Delay": [
+                    6.0,
+                    8.0
+                  ],
+                  "Action": {
+                    "Type": "State",
+                    "State": "Idle"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Sensor": {
+            "Type": "State",
+            "State": "ReturnToQueen"
+          },
+          "Instructions": [
+            {
+              "Reference": "Component_Instruction_Clear_Status_Animation"
+            },
+            {
+              "Continue": true,
+              "Sensor": {
+                "Type": "Beacon",
+                "Message": "QueenPheromone",
+                "Range": 64.0,
+                "TargetSlot": "LockedTarget",
+                "ConsumeMessage": false
+              },
+              "Actions": [
+                {
+                  "Type": "Log",
+                  "Message": "[ANT_DEBUG] >>> Ouvriere a capte le pheromone de la Reine! LockedTarget defini! <<<"
+                }
+              ]
+            },
+            {
+              "Continue": true,
+              "Sensor": {
+                "Type": "Any"
+              },
+              "Actions": [
+                {
+                  "Type": "DisplayName",
+                  "DisplayName": "[Ouvrière] 🏃 En route vers la Reine..."
+                }
+              ]
+            },
+            {
+              "Sensor": {
+                "Type": "Target",
+                "TargetSlot": "LockedTarget",
+                "Range": 7.0
+              },
+              "BodyMotion": {
+                "Type": "Nothing"
+              },
+              "ActionsBlocking": true,
+              "Actions": [
+                {
+                  "Type": "DisplayName",
+                  "DisplayName": "[Ouvrière] 🎁 Dépôt de nourriture..."
+                },
+                {
+                  "Type": "Log",
+                  "Message": "[ANT_DEBUG] >>> Fourmi ouvriere : Distance <= 7m! Lancement de l animation Deposit <<<"
+                },
+                {
+                  "Type": "PlayAnimation",
+                  "Slot": "Status",
+                  "Animation": "Deposit"
+                },
+                {
+                  "Type": "Timeout",
+                  "Delay": [
+                    0.3,
+                    0.5
+                  ]
+                },
+                {
+                  "Type": "Beacon",
+                  "Range": 10.0,
+                  "Message": "FoodDelivered",
+                  "TargetGroups": [
+                    "Critters"
+                  ]
+                },
+                {
+                  "Type": "Inventory",
+                  "Operation": "RemoveHeldItem",
+                  "UseTarget": false,
+                  "Count": 64
+                },
+                {
+                  "Type": "Inventory",
+                  "Operation": "ClearHeldItem",
+                  "UseTarget": false
+                },
+                {
+                  "Type": "Timeout",
+                  "Delay": [
+                    0.2,
+                    0.3
+                  ]
+                },
+                {
+                  "Type": "DisplayName",
+                  "DisplayName": "[Ouvrière] 💤 Mission accomplie"
+                },
+                {
+                  "Type": "Log",
+                  "Message": "[ANT_DEBUG] Fourmi ouvriere : Depot termine, mandibulaires vides, retour en Idle"
+                },
+                {
+                  "Type": "State",
+                  "State": "Idle"
+                }
+              ]
+            },
+            {
+              "Sensor": {
+                "Type": "Target",
+                "TargetSlot": "LockedTarget",
+                "Range": 64.0
+              },
+              "BodyMotion": {
+                "Type": "Seek",
+                "StopDistance": 4.8,
+                "SlowDownDistance": 6.0,
+                "RelativeSpeed": 0.95
+              }
+            },
+            {
+              "Sensor": {
+                "Type": "Any"
+              },
+              "Actions": [
+                {
+                  "Type": "Timeout",
+                  "Delay": [
+                    15,
+                    20
+                  ],
+                  "Action": {
+                    "Type": "State",
+                    "State": "Idle"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "NameTranslationKey": {
+    "Compute": "NameTranslationKey"
+  }
+}

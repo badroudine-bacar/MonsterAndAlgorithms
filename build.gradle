@@ -1,0 +1,43 @@
+// ============================================================
+// build.gradle (racine) — Monster & Algorithms
+// Java 21 (Temurin LTS installé), Gradle 8.10
+// ============================================================
+// NOTE : pas de plugins{} ici — chaque sous-projet applique 'java' lui-même
+
+subprojects {
+    apply plugin: 'java'
+
+    group = 'dev.nighttales.maa'
+    version = '0.1.0-alpha'
+
+    java {
+        sourceCompatibility = JavaVersion.VERSION_21
+        targetCompatibility = JavaVersion.VERSION_21
+    }
+
+    repositories {
+        mavenCentral()
+    }
+
+    dependencies {
+        // Tests
+        testImplementation 'org.junit.jupiter:junit-jupiter:5.11.0'
+        testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+    }
+
+    test {
+        useJUnitPlatform()
+    }
+
+    compileJava {
+        options.encoding = 'UTF-8'
+    }
+
+    // Génère le .jar avec le manifest Hytale inclus
+    jar {
+        from('src/main/resources') {
+            include 'manifest.json'
+        }
+        archiveFileName = "${project.name}-${version}.jar"
+    }
+}

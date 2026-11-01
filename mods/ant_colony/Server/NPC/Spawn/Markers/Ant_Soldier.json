@@ -1,0 +1,13 @@
+{
+  "Model": "NPC_Spawn_Marker",
+  "NPCs": [
+    {
+      "Name": "Ant_Soldier",
+      "Weight": 100,
+      "SpawnAfterGameTime": "PT0S"
+    }
+  ],
+  "ExclusionRadius": 3,
+  "MaxDropHeight": 2,
+  "DeactivationDistance": 100
+}

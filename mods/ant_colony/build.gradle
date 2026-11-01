@@ -1,0 +1,20 @@
+// build.gradle — module mods:ant_colony
+
+dependencies {
+    // compileOnly 'dev.hytale:hytale-plugin-api:1.0.+'
+}
+
+jar {
+    duplicatesStrategy = org.gradle.api.file.DuplicatesStrategy.EXCLUDE
+
+    from('Client') { into 'Client' }
+    from('Server') { into 'Server' }
+
+    manifest {
+        attributes(
+            'Plugin-Name': 'ant-colony',
+            'Plugin-Version': version,
+            'Plugin-Main': 'dev.nighttales.maa.antcolony.AntColonyPlugin'
+        )
+    }
+}
