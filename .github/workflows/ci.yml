@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main, develop ]
+
+jobs:
+  java-build:
+    name: Java 21 Build & Test (Gradle)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+
+      - name: Setup Gradle 8.10
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.10'
+
+      - name: Build and test all modules
+        run: gradle build --no-daemon
+
+      - name: Upload built JAR artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: mod-jars
+          path: mods/*/build/libs/*.jar
+          if-no-files-found: warn
+
+  python-check:
+    name: Python Syntax Check
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Compile Python scripts (syntax check)
+        run: |
+          python -m py_compile auto_coder.py proto/ant_simulation/simulate_aco.py tools/generate_anthill_prefab.py
